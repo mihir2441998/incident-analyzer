@@ -1,0 +1,1 @@
+After deploying payments-api version 2.8.1 to production, some POST /api/payments requests started failing with HTTP 503 errors. Please identify the likely cause, supporting evidence, and what information is still needed.
